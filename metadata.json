@@ -1,0 +1,5 @@
+{
+  "name": "Archetype Arena: The Literary Laboratory",
+  "description": "An advanced literary simulation tool that extracts character archetypes from public domain literature and models their interactions within dynamic environments using the Gemini API.",
+  "requestFramePermissions": []
+}
